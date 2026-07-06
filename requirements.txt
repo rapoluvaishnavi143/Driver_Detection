@@ -1,5 +1,5 @@
-streamlit
+streamlit==1.46.1
 opencv-python-headless==4.10.0.84
-mediapipe
-numpy<2
-Pillow
+mediapipe==0.10.14
+numpy==1.26.4
+Pillow==10.4.0
